@@ -1,0 +1,166 @@
+body {
+                background-color: #000000;
+                font-family: Arial, sans-serif;
+                text-align: center;
+                margin: 0;
+                padding: 20;
+                min-height: 3000px;
+                overflow:auto;
+                display: flex;
+                flex-direction: column;
+            }
+            .content-section {
+                min-height: 100vh;
+                padding: 80px 20px;
+            }
+            h1 {
+                color: #ffa31a;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 90px;
+            }
+            p{
+                color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 30px;
+            }
+            p1 {
+                color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;
+            }
+            p2 {
+                color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;
+                height: 100%;
+            }
+                
+        
+            h1 {
+                color: #ffa31a;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 40px;
+            }
+
+            p2 {
+                color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;
+            }
+
+            .nav-dropdown {
+                position:absolute;
+                top: 0px;
+                margin-top: 20px;
+                right: 50px;
+                display: inline-block;
+                margin: 20px;
+            }
+
+            .dropdown {
+                background-color: #ffa31a;
+                color: #000000;
+                padding: 10px 5px;
+                font-size: 16px;
+                font-weight: bold;
+                border-radius: 5px;
+                cursor: pointer;
+                list-style: none;
+            }
+
+
+
+
+            footer {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 50px;
+                align-items: center;
+                width: 100%;
+                position: relative;
+                margin-top: auto;
+                box-sizing: border-box;
+                background-color: #ffffff;
+                color: #000000;
+                text-align: left;
+                padding: 10px;
+                clear: both;
+            }
+            footer > * {
+                min-width: 0;
+            }
+            footer > :nth-child(2) {
+                text-align: center;
+            }
+            footer * {
+                color: #000000;
+            }
+            footer h3,
+            footer h4 {
+                font-size: 20px;
+            }
+            .footer-content p {
+                text-align: left;
+                margin: 0;
+                padding: 0 0 10px;
+            }
+            footer p,
+            footer li,
+            footer a {
+                font-size: 16px;
+            }
+            .footer-container {
+                max-width: 1200px;
+                margin: 0 auto;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 50px;
+            }
+            .footer-column {
+                flex: 1;
+                min-width: 200px;
+            }
+            .footer-column h3,
+            .footer-column h4 {
+                margin-bottom: 10px;
+                color: #000000;
+            }
+            .footer-column ul {
+                list-style: none;
+                padding: 0;
+                margin: 30px 0 0 0;
+            }
+            .footer-column ul li {
+                margin-bottom: 10px;
+            }
+            .footer-column a {
+                color: #000000;
+                text-decoration: none;
+                transition: color 0.3s ease;
+            }
+            .footer-column a:hover {
+                color: #000000;
+            }
+            .social-links a {
+                margin-right: 10px;
+                display: inline-block;
+            }

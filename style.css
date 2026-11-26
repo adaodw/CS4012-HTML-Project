@@ -265,3 +265,27 @@ footer a:hover {
         height: 400px;
     }
 }
+
+/*Ticket Box*/
+
+.ticket-section {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input[type="text"], input[type="date"], input[type="submit"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}

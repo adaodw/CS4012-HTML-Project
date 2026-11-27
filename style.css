@@ -67,6 +67,7 @@ h1 {
     gap: 15px;
     flex-wrap: wrap;
 }
+.centerTable { margin: 0px auto; }
           tr {  color: #ffffff;
                 margin-top: 20px;
                 text-align: center;

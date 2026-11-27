@@ -67,6 +67,26 @@ h1 {
     gap: 15px;
     flex-wrap: wrap;
 }
+          tr {  color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;
+            }
+            th {  color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;
+            }
+            td { color: #ffffff;
+                margin-top: 20px;
+                text-align: center;
+                margin: 0 auto;
+                padding: 10px;
+                font-size: 18px;}
 .cta-btn {
     background-color: #ffa31a;
     color: #000000;
